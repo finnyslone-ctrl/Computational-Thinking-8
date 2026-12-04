@@ -1,6 +1,12 @@
-name = input("To get full emortion ") 
-
-
-
-
+name = input("To get full imersion please wnter your name") 
+print ("note please use yes or no for all questions")
+print (f"{name} {name} come on its time for school")
+print ("i hate school nothing good ever happenes there")
+print ("but its better then being in this house")
+print (f"{name} to you long enough, also i wont be able to pick you up so you have to walk home.")
+print ("fine")
+print ("you spent the day going between classes and sitting by yourself")
+print ("it got to the end of the day and you started to walk home but you wanted a snack")
+print ("you knew if you got a snack it would be dark when ypu got home")
+input("do you want to get a snack?")
 
